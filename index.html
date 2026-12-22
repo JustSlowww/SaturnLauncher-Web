@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #2e2046;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .List {
+            display: flex;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+        }
+        .List li:first-child {
+            margin-right: auto;
+        }
+        ul li a {
+            text-align: center;
+            padding: 14px 16px;
+            color: white;
+            cursor: pointer;
+            font-family: raleway;
+        }
+        input[type=button] {
+            background-color: white;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: background-color 0.35s ease, transform 0.3s ease;
+        }
+        input[type=button]:hover {
+            background-color: rgba(255, 255, 255, 0.534);
+            box-shadow: 100px;
+            transform: translateY(-2px);
+        }
+    </style>
+    <title>SaturnLauncher</title>
+</head>
+
+<body>
+    <nav>
+    <ul class="List">
+        <li><img src="appicon.png" style="width: 50px; height: auto; margin-left: 10px;"></li>
+        <li><a>Home</a></li>
+        <li><a>Features</a></li>
+        <li><a>Makers</a></li>
+        </ul>
+    </nav>
+    <main style="flex: 1;">
+        <div style="display:flex; align-items: center; flex-direction: column;">
+            <h1 style="font-family: Raleway; color: white;">Download Saturn Launcher!</h1>
+            <h4 style="font-family: Raleway; color: rgba(255, 255, 255, 0.459);">SaturnLauncher is a lightweight, free, fast and opensource Minecraft Launcher</h4>
+            <div>
+                <input type="button" value="Download On Github">
+                <input type="button" value="Learn More...">
+            </div>
+            
+        </div>
+    </main>
+    <footer style="text-align: center;">
+        <a style="font-family: Raleway; color: rgba(255, 255, 255, 0.288);">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</a>
+    </footer>
+</body>
+
+</html>
