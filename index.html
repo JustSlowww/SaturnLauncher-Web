@@ -36,8 +36,9 @@
             font-family: Raleway;
             padding: 16px 32px;
             border-radius: 20px;
+            box-shadow: 5px;
             cursor: pointer;
-            transition: transform 0.3s ease;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
         input[type=button]:hover {
             box-shadow: 100px;
@@ -45,6 +46,12 @@
         }
         .downloadbutton {
             border: 1px solid #a18dec;
+        }
+        .appimg {
+            transition: transform 0.5s ease;
+        }
+        .appimg:hover {
+            transform: translateY(-4px);
         }
     </style>
     <title>SaturnLauncher</title>
@@ -64,11 +71,11 @@
             <h1 style="font-family: Raleway; color: white; margin-bottom: 0;">Download Saturn Launcher!</h1>
             <h4 style="font-family: Raleway; color: rgba(255, 255, 255, 0.459);">SaturnLauncher is a lightweight, free, fast and opensource Minecraft Launcher</h4>
             <a><input type="button" value="Download On Github" class="downloadbutton"></a>
-            <img src="appframe.png" style="margin-top: 2rem; width: 550; height: auto; border-radius: 22px;">
+            <img src="appframe.png" style="margin-top: 2rem; width: 550; height: auto; border-radius: 22px;" class="appimg">
         </div>
     </main>
     <footer style="text-align: center; margin-top: 1%;">
-        <a style="font-family: Raleway; color: rgba(255, 255, 255, 0.288);">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</a>
+        <a style="font-family: Raleway; color: #3e3b44ce;">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</a>
     </footer>
 </body>
 
