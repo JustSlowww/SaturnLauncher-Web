@@ -76,10 +76,11 @@
 <body>
     <nav>
     <ul class="List">
-        <li><img src="appicon.png" style="width: 50px; height: auto; margin-left: 10px;"></li>
-        <li><a>Home</a></li>
-        <li><a>Features</a></li>
+        <li><a href="#"><img src="appicon.png" style="width: 50px; height: auto; margin-left: 10px;"></a></li>
+        <li><a href="#">Home</a></li>
+        <li><a href="#features">Features</a></li>
         <li><a>Makers</a></li>
+        <li><a href="https://github.com/swarties/SaturnLauncher" target="_blank"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
         </ul>
     </nav>
     <main style="flex: 1;">
@@ -94,23 +95,48 @@
             <img src="appframe.png" class="appimg">
         </div>
         <!--What We Do Better-->
-        <div style="display:flex; align-items: center; flex-direction: column;">
-            <h2 style="font-family: Raleway; color: white; margin-bottom: 0;">What We Do Better</h2>
+        <div style="display:flex; align-items: center; flex-direction: column;" id="features">
+            <h2 style="font-family: Raleway; color: white; margin-bottom: 0; margin-top: 2%;">What We Do Better</h2>
             <div style="display: grid; grid-template-columns: auto auto auto; padding: 20px;">
+                <!--Row 1-->
                 <div class="Item">
-                    <h3 style="font-weight: bold; margin-top: 0;">Faster than the others</h3>
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket preview-icon"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg>
+                        <h3 style="font-weight: bold; margin-top: 0; margin-bottom: 0;">Faster than the others</h3>
+                    </div>
                     <hr/>
-                    <a>SaturnLauncher is roughly 35 seconds faster than prism launcher when installing and running a minecraft modpack according to benchmarks</a>
+                    <a>SaturnLauncher is roughly 35 seconds faster than prism launcher when installing and running a modpack</a>
                 </div>
                 <div class="Item">
-                    <h3 style="font-weight: bold; margin-top: 0;">Import your old instances</h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-import preview-icon"><path d="M12 3v12"/><path d="m8 11 4 4 4-4"/><path d="M8 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-4"/></svg>
+                    <h3 style="font-weight: bold; margin-top: 0; margin-bottom: 0;">Import your old instances</h3>
                     <hr/>
                     <a>SaturnLauncher allows you to easily import your prism instances at the press of a button</a>
                 </div>
                 <div class="Item">
-                    <h3 style="font-weight: bold; margin-top: 0;">Safe Token Storage</h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check preview-icon"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+                    <h3 style="font-weight: bold; margin-top: 0; margin-bottom: 0;">Safe Token Storage</h3>
                     <hr/>
-                    <a>SaturnLauncher NEVER stores your minecraft token in a .json file. Instead we store it on windows' DPAPI or the linux keyring</a>
+                    <a>SaturnLauncher stores your token in your os' keyring</a>
+                </div>
+                <!--Row 2-->
+                <div class="Item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-fast-forward preview-icon"><path d="M12 6a2 2 0 0 1 3.414-1.414l6 6a2 2 0 0 1 0 2.828l-6 6A2 2 0 0 1 12 18z"/><path d="M2 6a2 2 0 0 1 3.414-1.414l6 6a2 2 0 0 1 0 2.828l-6 6A2 2 0 0 1 2 18z"/></svg>
+                    <h3 style="font-weight: bold; margin-top: 0; margin-bottom: 0;">Quickplay on the launcher</h3>
+                    <hr/>
+                    <a>SaturnLauncher allows you on specific versions to launch directly into your worlds</a>
+                </div>
+                <div class="Item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-person preview-icon"><path d="M12 8v6"/><path d="m15 21-.578-1.734A26.6 26.6 0 0 0 12 14a26.6 26.6 0 0 0-2.422 5.266L9 21"/><path d="M7 13s2.415-5 5-5 5 5 5 5"/><circle cx="12" cy="4" r="1" fill="currentColor"/></svg>
+                    <h3 style="font-weight: bold; margin-top: 0; margin-bottom: 0;">Change skins on the launcher</h3>
+                    <hr/>
+                    <a>Select and apply your skin without ever touching the minecraft website</a>
+                </div>
+                <div class="Item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dollar-sign-off preview-icon"><path d="M12 18v-2"/><path d="M12 6.344V6"/><path d="M15.414 15.414A2 2 0 0 1 14 16H8"/><path d="M16 8h-2.344"/><path d="M19.071 19.071A1 1 0 0 1 4.93 4.93"/><path d="m2 2 20 20"/><path d="M8.357 2.687a10 10 0 0 1 12.956 12.956"/><path d="M8.586 8.586A2 2 0 0 0 10 12h2"/></svg>
+                    <h3 style="font-weight: bold; margin-top: 0; margin-bottom: 0;">Free and opensource</h3>
+                    <hr/>
+                    <a>SaturnLauncher's code is publicly available on github forever.</a>
                 </div>
             </div>
         </div>
